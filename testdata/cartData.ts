@@ -8,7 +8,7 @@ export const cart = {
 export const validuserLogin = {
      username : "standard_user",
      password : "secret_sauce",
-     bname : "Login"
+     bname : 'Login'
 }
 
 export const weblink = {
